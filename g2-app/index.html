@@ -63,15 +63,15 @@
       <pre id="mirror" aria-live="polite">Connecting…</pre>
 
       <form id="cmd">
-        <label for="cmdText">Command (typed, stands in for voice)</label>
+        <label for="cmdText">YOUR COMMAND: what you would say to the glasses</label>
         <div class="row">
-          <input id="cmdText" autocomplete="off" placeholder="send my Solana address" />
+          <input id="cmdText" autocomplete="off" placeholder="send my ton address" />
           <button type="submit">Say it</button>
         </div>
       </form>
 
       <form id="sim" hidden>
-        <label for="simText">Developer: simulate an incoming Telegram request</label>
+        <label for="simText">TEST: a friend ASKS for your address (a fake incoming message)</label>
         <div class="row">
           <input id="simText" autocomplete="off" value="hey can you send me your sol address?" />
           <button type="submit">Simulate</button>
@@ -79,10 +79,10 @@
       </form>
 
       <form id="simShare" hidden>
-        <label for="simAddr">Developer: simulate someone sending you an address</label>
+        <label for="simAddr">TEST: a friend SENDS you an address (paste a full address)</label>
         <div class="row">
           <input id="simFrom" autocomplete="off" value="Ada" aria-label="Sender name" style="flex: 0 0 30%" />
-          <input id="simAddr" autocomplete="off" placeholder="address they send" aria-label="Address" />
+          <input id="simAddr" autocomplete="off" placeholder="paste the full address" aria-label="Address" />
           <button type="submit">Simulate</button>
         </div>
       </form>
