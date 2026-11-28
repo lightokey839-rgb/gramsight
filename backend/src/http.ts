@@ -130,7 +130,7 @@ export function createApiServer(opts: ApiOptions): Server {
         case '/api/dev/request': {
           // Dev only: simulate "send me your address" (Flow A).
           if (!dev?.flowA) return send(res, 404, { error: 'not found' })
-          const text = str(body.text, 300, 'can you send me your sol address?')
+          const text = str(body.text, 300, 'can you send me your ton address?')
           const chatId = typeof body.chatId === 'number' ? body.chatId : dev.chatId ? await dev.chatId() : 0
           dev.flowA.addRequest({
             chatId,
