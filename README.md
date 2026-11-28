@@ -2,6 +2,8 @@
 
 **Gramsight checks who you're paying before you pay, without touching your phone.**
 
+**Demo video (2 min):** https://youtu.be/gD9Gogny-2c
+
 An AI wallet assistant for Telegram, on your Even Realities G2 glasses. Like Confirmation of Payee at UK banks, it checks that an address belongs to the person you think it does (the wallet on their own Telegram profile) before any money moves, and it hands out your own addresses safely when someone asks.
 
 - **Give out your address (Flow A):** someone in a Telegram chat asks for your address. The request shows on your glasses, you say "can u send Ada my sol addy", check the confirmation card and tap. The reply goes out from your own Telegram account. The address comes from your owner-only vault, never from the AI.

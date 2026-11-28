@@ -69,4 +69,4 @@ Details: [docs/FEATURE-REQUESTS.md](https://github.com/lightokey839-rgb/gramsigh
 ## Links
 
 - Repo: https://github.com/lightokey839-rgb/gramsight
-- Demo video: TODO (3 minutes or less)
+- Demo video: https://youtu.be/gD9Gogny-2c
