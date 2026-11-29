@@ -2,7 +2,7 @@
 
 **Gramsight checks who you're paying before you pay, without touching your phone.**
 
-**Demo video (2 min):** https://youtu.be/gD9Gogny-2c
+**Demo video (2 min):** https://youtu.be/gD9Gogny-2c · **Live payment proof:** [the 1 Gram from the demo on Tonviewer (testnet)](https://testnet.tonviewer.com/0QDFNkha4el60EnN_1CO813EcRLDLjsInqkvIIZzw-4fmull)
 
 An AI wallet assistant for Telegram, on your Even Realities G2 glasses. Like Confirmation of Payee at UK banks, it checks that an address belongs to the person you think it does (the wallet on their own Telegram profile) before any money moves, and it hands out your own addresses safely when someone asks.
 

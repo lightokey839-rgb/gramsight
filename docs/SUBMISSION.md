@@ -70,3 +70,4 @@ Details: [docs/FEATURE-REQUESTS.md](https://github.com/lightokey839-rgb/gramsigh
 
 - Repo: https://github.com/lightokey839-rgb/gramsight
 - Demo video: https://youtu.be/gD9Gogny-2c
+- Live payment proof (TON testnet): the 1 Gram sent from the glasses in the demo, "Gramsight testnet payment", https://testnet.tonviewer.com/0QDFNkha4el60EnN_1CO813EcRLDLjsInqkvIIZzw-4fmull
